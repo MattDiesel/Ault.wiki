@@ -5,6 +5,7 @@ The source code is parsed to a syntax tree, which is stored as a flat array. Eac
 ## The AST array indices
 
 The columns of the array are as follows:
+
 0. `AP_STI_BRTYPE` - The branch type, one of the `AP_BR_*` constants
 1. `AP_STI_VALUE` - The values associated with this branch/leaf. Meaning depends on `AP_STI_BRTYPE`.
 2. `AP_STI_LEFT` - The index of the left child branch typically. Meaning depends on `AP_STI_BRTYPE`.
