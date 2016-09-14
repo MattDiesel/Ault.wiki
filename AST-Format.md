@@ -103,3 +103,8 @@ An array lookup statement. The left side is the array expression (normally a var
 ### `AP_BR_FUNCCALL`
 
 A function call. The left column is the expression for the function, the right column the comma separated list of arguments.
+
+### Ternary Operator
+
+Same as `AP_BR_OPERATOR` except that the right hand side is a comma separated pair of expressions, the first if the condition evaluates to true, the second if false.
+
